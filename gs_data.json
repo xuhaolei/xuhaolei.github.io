@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T02:17:07.187910+00:00",
-  "citedby": 285,
+  "updated": "2026-11-30T02:17:06.812793+00:00",
+  "citedby": 286,
   "publications": {
     "Wg2cuHUAAAAJ:Zph67rFs4hoC": {
       "author_pub_id": "Wg2cuHUAAAAJ:Zph67rFs4hoC",
@@ -89,7 +89,7 @@
         "title": "Svgenius: Benchmarking llms in svg understanding, editing and generation",
         "pub_year": "2025"
       },
-      "num_citations": 34,
+      "num_citations": 35,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4301583774702433366,17907468025385834552"
     },
     "Wg2cuHUAAAAJ:d1gkVwhDpl0C": {
