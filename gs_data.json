@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T02:17:07.374770+00:00",
-  "citedby": 287,
+  "updated": "2026-12-04T02:17:07.526282+00:00",
+  "citedby": 290,
   "publications": {
     "Wg2cuHUAAAAJ:Zph67rFs4hoC": {
       "author_pub_id": "Wg2cuHUAAAAJ:Zph67rFs4hoC",
@@ -8,7 +8,7 @@
         "title": "Easysteer: A unified framework for high-performance and extensible llm steering",
         "pub_year": "2026"
       },
-      "num_citations": 24,
+      "num_citations": 25,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3538669854667279693"
     },
     "Wg2cuHUAAAAJ:ULOm3_A8WrAC": {
@@ -71,7 +71,7 @@
         "title": "Let LRMs break free from overthinking via self-braking tuning",
         "pub_year": "2026"
       },
-      "num_citations": 55,
+      "num_citations": 56,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=18262388396695518865,9623684275717144926"
     },
     "Wg2cuHUAAAAJ:roLk4NBRz8UC": {
@@ -89,7 +89,7 @@
         "title": "Svgenius: Benchmarking llms in svg understanding, editing and generation",
         "pub_year": "2025"
       },
-      "num_citations": 35,
+      "num_citations": 36,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4301583774702433366,17907468025385834552"
     },
     "Wg2cuHUAAAAJ:d1gkVwhDpl0C": {
