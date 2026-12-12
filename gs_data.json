@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:17:07.277737+00:00",
-  "citedby": 292,
+  "updated": "2026-12-12T02:17:06.698509+00:00",
+  "citedby": 297,
   "publications": {
     "Wg2cuHUAAAAJ:Zph67rFs4hoC": {
       "author_pub_id": "Wg2cuHUAAAAJ:Zph67rFs4hoC",
@@ -17,7 +17,7 @@
         "title": "When metrics reward the worst translations: Internalizing cultural reasoning for social media translation evaluation",
         "pub_year": "2026"
       },
-      "num_citations": 2,
+      "num_citations": 3,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2587343632885714072"
     },
     "Wg2cuHUAAAAJ:dhFuZR0502QC": {
@@ -26,7 +26,7 @@
         "title": "Pass the baton: Trajectory-relayed on-policy distillation",
         "pub_year": "2026"
       },
-      "num_citations": 16,
+      "num_citations": 17,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14679767045951045643,3391326149049423934"
     },
     "Wg2cuHUAAAAJ:QIV2ME_5wuYC": {
@@ -44,7 +44,7 @@
         "title": "Perceive-to-reason: Decoupling perception and reasoning for fine-grained visual reasoning",
         "pub_year": "2026"
       },
-      "num_citations": 3,
+      "num_citations": 4,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9810251283789824754"
     },
     "Wg2cuHUAAAAJ:9ZlFYXVOiuMC": {
@@ -89,7 +89,7 @@
         "title": "Svgenius: Benchmarking llms in svg understanding, editing and generation",
         "pub_year": "2025"
       },
-      "num_citations": 37,
+      "num_citations": 38,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4301583774702433366,17907468025385834552"
     },
     "Wg2cuHUAAAAJ:d1gkVwhDpl0C": {
@@ -98,7 +98,7 @@
         "title": "A survey on (m) llm-based gui agents",
         "pub_year": "2025"
       },
-      "num_citations": 114,
+      "num_citations": 115,
       "cite_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8686226610490188839,4768237544920555440,17298897713330488334"
     },
     "Wg2cuHUAAAAJ:hqOjcs7Dif8C": {
